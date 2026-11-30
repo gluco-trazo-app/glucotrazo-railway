@@ -1,0 +1,16 @@
+{
+  "proyecto": "glucotrazo",
+  "entorno": "production",
+  "revisado_en": "PENDIENTE",
+  "evidencia_panel": "PENDIENTE",
+  "servicios": [
+    {"nombre": "Postgres", "dominios_publicos": [], "tcp_proxies": []},
+    {"nombre": "api", "dominios_publicos": ["api-ejemplo.up.railway.app"], "tcp_proxies": []},
+    {"nombre": "web", "dominios_publicos": ["web-ejemplo.up.railway.app"], "tcp_proxies": []},
+    {"nombre": "orquestador", "dominios_publicos": [], "tcp_proxies": []},
+    {"nombre": "comidas", "dominios_publicos": [], "tcp_proxies": []},
+    {"nombre": "glucosa", "dominios_publicos": [], "tcp_proxies": []},
+    {"nombre": "analista", "dominios_publicos": [], "tcp_proxies": []},
+    {"nombre": "telegram", "dominios_publicos": [], "tcp_proxies": []}
+  ]
+}

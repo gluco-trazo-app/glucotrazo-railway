@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+.venv/
+.railway/
+__pycache__/
+*.local.json
+evidencias/capturas/*
+!evidencias/capturas/.gitkeep
